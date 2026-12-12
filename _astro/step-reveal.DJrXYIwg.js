@@ -1,0 +1,1 @@
+function e(e,{step:t,then:n=t,onStep:r,label:i}){let a=t;return e?.addEventListener(`click`,()=>{a+=n,r()}),{get cap(){return a},reset(){a=t},paint(t){let r=t-a;return e&&(e.hidden=r<=0,i&&r>0&&(e.textContent=i(r,Math.min(r,n)))),Math.min(t,a)}}}function t(e,t,n){let r=new Set(n.slice(0,e.cap));for(let e of t)e.hidden=!r.has(e);return e.paint(n.length)}export{e as n,t};

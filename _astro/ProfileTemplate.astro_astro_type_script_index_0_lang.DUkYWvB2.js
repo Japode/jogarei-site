@@ -1,0 +1,1 @@
+import{r as e}from"./share.BgZiElSB.js";var t=document.querySelector(`[data-perfil-share]`),n=t?.querySelector(`[data-perfil-share-label]`);t?.addEventListener(`click`,async()=>{let r=location.href.split(`#`)[0];if(await e({title:document.title,url:r})!==`copied`)return;let i=n.textContent;n.textContent=t.dataset.copied,setTimeout(()=>{n.textContent=i},2500)});

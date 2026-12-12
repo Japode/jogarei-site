@@ -1,0 +1,1 @@
+import{t as e}from"./embed.-TVlOazp.js";for(let t of document.querySelectorAll(`[data-radar-short]`)){let n=t.querySelector(`[data-radar-play]`);n?.addEventListener(`click`,r=>{r.preventDefault(),e(n,t.dataset.embed,{title:n.getAttribute(`aria-label`)??`Radar de ofertas`,className:`player`,mode:`replace`,focus:!0})})}

@@ -1,0 +1,1 @@
+import{t as e}from"./scroll-rail.BdAYZctp.js";for(let t of document.querySelectorAll(`[data-shelf]`)){let n=t.querySelector(`[data-shelf-row]`),r=t.querySelector(`[data-shelf-prev]`),i=t.querySelector(`[data-shelf-next]`);r&&i&&e(n,[[r,-1],[i,1]],{step:e=>e.clientWidth})}

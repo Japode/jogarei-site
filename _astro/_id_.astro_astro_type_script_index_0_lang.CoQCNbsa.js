@@ -1,0 +1,1 @@
+import{a as e}from"./save.Ba0HMQFN.js";import{n as t}from"./share.BgZiElSB.js";e(),document.querySelectorAll(`[data-copy]`).forEach(e=>{e.addEventListener(`click`,async()=>{let n=e.parentElement?.querySelector(`[data-badge-code]`)?.textContent??``;e.textContent=await t(n)?`Copied`:`Select and copy the code`})});

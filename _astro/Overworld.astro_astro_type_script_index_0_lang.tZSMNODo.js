@@ -1,0 +1,1 @@
+import{t as e}from"./diorama.49igMXpk.js";var t=document.querySelector(`[data-overworld]`);t&&e(t);

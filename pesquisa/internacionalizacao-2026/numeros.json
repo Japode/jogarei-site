@@ -1,0 +1,507 @@
+{
+ "about": "JO543: Internationalisation of Brazilian games, 2026. Every figure of the study; built by python -m jogarei_crawler research-intl.",
+ "inputs": {
+  "amostra": "research/review_languages.json",
+  "catalogo": "games.json",
+  "lida_entre": [
+   "2026-12-11",
+   "2026-12-11"
+  ],
+  "metodo_amostra": {
+   "detector": "lingua",
+   "min_chars": 20,
+   "min_reviews": 10,
+   "order": "most recent",
+   "pages": 2,
+   "per_page": 10
+  }
+ },
+ "regras": {
+  "min_detectadas": 5,
+  "min_grupo": 10,
+  "idioma_de_casa": "pt"
+ },
+ "cobertura": {
+  "jogos": 1545,
+  "analises_lidas": 29015,
+  "idioma_detectado": 25832,
+  "nao_detectado": 3183,
+  "jogos_com_idiomas_da_loja": 1545
+ },
+ "idiomas_das_analises": {
+  "en": {
+   "analises": 13122,
+   "parte": 0.508
+  },
+  "pt": {
+   "analises": 5954,
+   "parte": 0.23
+  },
+  "ru": {
+   "analises": 1858,
+   "parte": 0.072
+  },
+  "zh": {
+   "analises": 1144,
+   "parte": 0.044
+  },
+  "es": {
+   "analises": 877,
+   "parte": 0.034
+  },
+  "de": {
+   "analises": 546,
+   "parte": 0.021
+  },
+  "ja": {
+   "analises": 522,
+   "parte": 0.02
+  },
+  "tr": {
+   "analises": 470,
+   "parte": 0.018
+  },
+  "ko": {
+   "analises": 371,
+   "parte": 0.014
+  },
+  "fr": {
+   "analises": 331,
+   "parte": 0.013
+  },
+  "pl": {
+   "analises": 186,
+   "parte": 0.007
+  },
+  "it": {
+   "analises": 115,
+   "parte": 0.004
+  },
+  "uk": {
+   "analises": 71,
+   "parte": 0.003
+  },
+  "hu": {
+   "analises": 48,
+   "parte": 0.002
+  },
+  "cs": {
+   "analises": 43,
+   "parte": 0.002
+  },
+  "nl": {
+   "analises": 37,
+   "parte": 0.001
+  },
+  "th": {
+   "analises": 27,
+   "parte": 0.001
+  },
+  "ro": {
+   "analises": 23,
+   "parte": 0.001
+  },
+  "sv": {
+   "analises": 23,
+   "parte": 0.001
+  },
+  "id": {
+   "analises": 22,
+   "parte": 0.001
+  },
+  "fi": {
+   "analises": 18,
+   "parte": 0.001
+  },
+  "da": {
+   "analises": 16,
+   "parte": 0.001
+  },
+  "vi": {
+   "analises": 4,
+   "parte": 0
+  },
+  "ar": {
+   "analises": 3,
+   "parte": 0
+  },
+  "el": {
+   "analises": 1,
+   "parte": 0
+  }
+ },
+ "geral": {
+  "jogos": 1545,
+  "com_amostra": 1510,
+  "mediana_fora": 0.842,
+  "agregado_fora": 0.77,
+  "maioria_fora": 0.854
+ },
+ "idiomas_na_loja": {
+  "mediana_por_jogo": 2,
+  "mais_comuns": [
+   {
+    "idioma": "English",
+    "jogos": 1545,
+    "parte": 1
+   },
+   {
+    "idioma": "Portuguese - Brazil",
+    "jogos": 1053,
+    "parte": 0.682
+   },
+   {
+    "idioma": "Spanish - Spain",
+    "jogos": 506,
+    "parte": 0.328
+   },
+   {
+    "idioma": "German",
+    "jogos": 476,
+    "parte": 0.308
+   },
+   {
+    "idioma": "French",
+    "jogos": 475,
+    "parte": 0.307
+   },
+   {
+    "idioma": "Simplified Chinese",
+    "jogos": 453,
+    "parte": 0.293
+   },
+   {
+    "idioma": "Japanese",
+    "jogos": 426,
+    "parte": 0.276
+   },
+   {
+    "idioma": "Russian",
+    "jogos": 405,
+    "parte": 0.262
+   },
+   {
+    "idioma": "Italian",
+    "jogos": 328,
+    "parte": 0.212
+   },
+   {
+    "idioma": "Spanish - Latin America",
+    "jogos": 306,
+    "parte": 0.198
+   },
+   {
+    "idioma": "Korean",
+    "jogos": 305,
+    "parte": 0.197
+   },
+   {
+    "idioma": "Traditional Chinese",
+    "jogos": 239,
+    "parte": 0.155
+   },
+   {
+    "idioma": "Portuguese - Portugal",
+    "jogos": 183,
+    "parte": 0.118
+   },
+   {
+    "idioma": "Polish",
+    "jogos": 170,
+    "parte": 0.11
+   },
+   {
+    "idioma": "Turkish",
+    "jogos": 163,
+    "parte": 0.106
+   }
+  ]
+ },
+ "cruzamentos": {
+  "publicacao": {
+   "propria": {
+    "jogos": 1172,
+    "com_amostra": 1150,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.773,
+    "maioria_fora": 0.854
+   },
+   "publicadora": {
+    "jogos": 373,
+    "com_amostra": 360,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.759,
+    "maioria_fora": 0.853
+   }
+  },
+  "genero": {
+   "Ação": {
+    "jogos": 696,
+    "com_amostra": 673,
+    "mediana_fora": 0.8,
+    "agregado_fora": 0.732,
+    "maioria_fora": 0.814
+   },
+   "Casual": {
+    "jogos": 470,
+    "com_amostra": 466,
+    "mediana_fora": 0.889,
+    "agregado_fora": 0.837,
+    "maioria_fora": 0.931
+   },
+   "Aventura": {
+    "jogos": 241,
+    "com_amostra": 236,
+    "mediana_fora": 0.833,
+    "agregado_fora": 0.723,
+    "maioria_fora": 0.801
+   },
+   "RPG": {
+    "jogos": 24,
+    "com_amostra": 24,
+    "mediana_fora": 0.886,
+    "agregado_fora": 0.815,
+    "maioria_fora": 0.875
+   },
+   "Estratégia": {
+    "jogos": 23,
+    "com_amostra": 23,
+    "mediana_fora": 0.933,
+    "agregado_fora": 0.816,
+    "maioria_fora": 0.87
+   },
+   "Simulação": {
+    "jogos": 22,
+    "com_amostra": 22,
+    "mediana_fora": 0.946,
+    "agregado_fora": 0.929,
+    "maioria_fora": 1
+   },
+   "Corrida": {
+    "jogos": 13,
+    "com_amostra": 13,
+    "mediana_fora": 0.727,
+    "agregado_fora": 0.735,
+    "maioria_fora": 0.846
+   },
+   "Multijogador Massivo": {
+    "jogos": 6,
+    "com_amostra": 6
+   },
+   "Esportes": {
+    "jogos": 2,
+    "com_amostra": 2
+   },
+   "Violência": {
+    "jogos": 2,
+    "com_amostra": 2
+   },
+   "Conteúdo sexual": {
+    "jogos": 1,
+    "com_amostra": 0
+   },
+   "Design e ilustração": {
+    "jogos": 1,
+    "com_amostra": 1
+   },
+   "Educação": {
+    "jogos": 1,
+    "com_amostra": 1
+   },
+   "Utilitários": {
+    "jogos": 1,
+    "com_amostra": 1
+   }
+  },
+  "ano": {
+   "2009": {
+    "jogos": 1,
+    "com_amostra": 1
+   },
+   "2010": {
+    "jogos": 2,
+    "com_amostra": 2
+   },
+   "2013": {
+    "jogos": 2,
+    "com_amostra": 2
+   },
+   "2014": {
+    "jogos": 18,
+    "com_amostra": 18,
+    "mediana_fora": 0.933,
+    "agregado_fora": 0.847,
+    "maioria_fora": 0.944
+   },
+   "2015": {
+    "jogos": 43,
+    "com_amostra": 43,
+    "mediana_fora": 0.895,
+    "agregado_fora": 0.819,
+    "maioria_fora": 0.93
+   },
+   "2016": {
+    "jogos": 65,
+    "com_amostra": 64,
+    "mediana_fora": 0.938,
+    "agregado_fora": 0.89,
+    "maioria_fora": 0.969
+   },
+   "2017": {
+    "jogos": 92,
+    "com_amostra": 91,
+    "mediana_fora": 0.941,
+    "agregado_fora": 0.9,
+    "maioria_fora": 0.967
+   },
+   "2018": {
+    "jogos": 80,
+    "com_amostra": 80,
+    "mediana_fora": 0.886,
+    "agregado_fora": 0.8,
+    "maioria_fora": 0.875
+   },
+   "2019": {
+    "jogos": 92,
+    "com_amostra": 87,
+    "mediana_fora": 0.895,
+    "agregado_fora": 0.825,
+    "maioria_fora": 0.908
+   },
+   "2020": {
+    "jogos": 163,
+    "com_amostra": 161,
+    "mediana_fora": 0.857,
+    "agregado_fora": 0.797,
+    "maioria_fora": 0.888
+   },
+   "2021": {
+    "jogos": 348,
+    "com_amostra": 341,
+    "mediana_fora": 0.833,
+    "agregado_fora": 0.771,
+    "maioria_fora": 0.877
+   },
+   "2022": {
+    "jogos": 219,
+    "com_amostra": 216,
+    "mediana_fora": 0.789,
+    "agregado_fora": 0.741,
+    "maioria_fora": 0.829
+   },
+   "2023": {
+    "jogos": 136,
+    "com_amostra": 127,
+    "mediana_fora": 0.75,
+    "agregado_fora": 0.716,
+    "maioria_fora": 0.772
+   },
+   "2024": {
+    "jogos": 146,
+    "com_amostra": 143,
+    "mediana_fora": 0.833,
+    "agregado_fora": 0.725,
+    "maioria_fora": 0.804
+   },
+   "2025": {
+    "jogos": 86,
+    "com_amostra": 83,
+    "mediana_fora": 0.684,
+    "agregado_fora": 0.666,
+    "maioria_fora": 0.723
+   },
+   "2026": {
+    "jogos": 52,
+    "com_amostra": 51,
+    "mediana_fora": 0.722,
+    "agregado_fora": 0.657,
+    "maioria_fora": 0.667
+   }
+  },
+  "preco": {
+   "ate-20": {
+    "jogos": 1095,
+    "com_amostra": 1083,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.771,
+    "maioria_fora": 0.858
+   },
+   "20-a-50": {
+    "jogos": 271,
+    "com_amostra": 257,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.76,
+    "maioria_fora": 0.833
+   },
+   "gratis": {
+    "jogos": 126,
+    "com_amostra": 121,
+    "mediana_fora": 0.833,
+    "agregado_fora": 0.773,
+    "maioria_fora": 0.86
+   },
+   "mais-de-50": {
+    "jogos": 44,
+    "com_amostra": 41,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.768,
+    "maioria_fora": 0.829
+   }
+  },
+  "idiomas_na_loja": {
+   "1": {
+    "jogos": 479,
+    "com_amostra": 466,
+    "mediana_fora": 0.929,
+    "agregado_fora": 0.87,
+    "maioria_fora": 0.955
+   },
+   "2-3": {
+    "jogos": 464,
+    "com_amostra": 453,
+    "mediana_fora": 0.688,
+    "agregado_fora": 0.644,
+    "maioria_fora": 0.715
+   },
+   "4-9": {
+    "jogos": 324,
+    "com_amostra": 319,
+    "mediana_fora": 0.833,
+    "agregado_fora": 0.77,
+    "maioria_fora": 0.853
+   },
+   "10+": {
+    "jogos": 278,
+    "com_amostra": 272,
+    "mediana_fora": 0.882,
+    "agregado_fora": 0.811,
+    "maioria_fora": 0.912
+   }
+  },
+  "tem_portugues_br": {
+   "true": {
+    "jogos": 1053,
+    "com_amostra": 1031,
+    "mediana_fora": 0.789,
+    "agregado_fora": 0.723,
+    "maioria_fora": 0.806
+   },
+   "false": {
+    "jogos": 492,
+    "com_amostra": 479,
+    "mediana_fora": 0.933,
+    "agregado_fora": 0.873,
+    "maioria_fora": 0.956
+   }
+  },
+  "tem_ingles": {
+   "true": {
+    "jogos": 1545,
+    "com_amostra": 1510,
+    "mediana_fora": 0.842,
+    "agregado_fora": 0.77,
+    "maioria_fora": 0.854
+   }
+  }
+ }
+}

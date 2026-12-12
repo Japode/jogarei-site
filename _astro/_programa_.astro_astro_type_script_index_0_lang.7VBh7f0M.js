@@ -1,0 +1,1 @@
+import{n as e}from"./like.DcWMwXG8.js";import{t}from"./embed.-TVlOazp.js";e();for(let e of document.querySelectorAll(`[data-video-embed]`))e.addEventListener(`click`,()=>{t(e,e.dataset.videoEmbed,{title:e.dataset.videoTitle??``,mode:`replace`,focus:!0})},{once:!0});

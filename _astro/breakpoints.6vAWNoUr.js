@@ -1,0 +1,1 @@
+var e={phone:600,small:640,tablet:760,desktop:995},t=t=>matchMedia(`(max-width: ${e[t]}px)`),n=t=>matchMedia(`(min-width: ${e[t]+1}px)`);export{n,t};

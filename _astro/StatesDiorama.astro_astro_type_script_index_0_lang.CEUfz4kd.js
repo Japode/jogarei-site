@@ -1,0 +1,1 @@
+import{t as e}from"./diorama.49igMXpk.js";var t=document.querySelector(`.states-3d[data-overworld]`);t&&e(t);

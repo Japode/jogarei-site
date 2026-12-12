@@ -1,0 +1,45 @@
+﻿cruzamento,grupo,jogos,com_amostra,mediana_fora,agregado_fora,maioria_fora
+geral,todos,1545,1510,0.842,0.77,0.854
+publicacao,propria,1172,1150,0.842,0.773,0.854
+publicacao,publicadora,373,360,0.842,0.759,0.853
+genero,Ação,696,673,0.8,0.732,0.814
+genero,Casual,470,466,0.889,0.837,0.931
+genero,Aventura,241,236,0.833,0.723,0.801
+genero,RPG,24,24,0.886,0.815,0.875
+genero,Estratégia,23,23,0.933,0.816,0.87
+genero,Simulação,22,22,0.946,0.929,1
+genero,Corrida,13,13,0.727,0.735,0.846
+genero,Multijogador Massivo,6,6,,,
+genero,Esportes,2,2,,,
+genero,Violência,2,2,,,
+genero,Conteúdo sexual,1,0,,,
+genero,Design e ilustração,1,1,,,
+genero,Educação,1,1,,,
+genero,Utilitários,1,1,,,
+ano,2009,1,1,,,
+ano,2010,2,2,,,
+ano,2013,2,2,,,
+ano,2014,18,18,0.933,0.847,0.944
+ano,2015,43,43,0.895,0.819,0.93
+ano,2016,65,64,0.938,0.89,0.969
+ano,2017,92,91,0.941,0.9,0.967
+ano,2018,80,80,0.886,0.8,0.875
+ano,2019,92,87,0.895,0.825,0.908
+ano,2020,163,161,0.857,0.797,0.888
+ano,2021,348,341,0.833,0.771,0.877
+ano,2022,219,216,0.789,0.741,0.829
+ano,2023,136,127,0.75,0.716,0.772
+ano,2024,146,143,0.833,0.725,0.804
+ano,2025,86,83,0.684,0.666,0.723
+ano,2026,52,51,0.722,0.657,0.667
+preco,ate-20,1095,1083,0.842,0.771,0.858
+preco,20-a-50,271,257,0.842,0.76,0.833
+preco,gratis,126,121,0.833,0.773,0.86
+preco,mais-de-50,44,41,0.842,0.768,0.829
+idiomas_na_loja,1,479,466,0.929,0.87,0.955
+idiomas_na_loja,2-3,464,453,0.688,0.644,0.715
+idiomas_na_loja,4-9,324,319,0.833,0.77,0.853
+idiomas_na_loja,10+,278,272,0.882,0.811,0.912
+tem_portugues_br,true,1053,1031,0.789,0.723,0.806
+tem_portugues_br,false,492,479,0.933,0.873,0.956
+tem_ingles,true,1545,1510,0.842,0.77,0.854
